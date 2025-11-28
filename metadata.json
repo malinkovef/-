@@ -1,0 +1,5 @@
+{
+  "name": "TeleSwipe",
+  "description": "A hybrid messaging application combining Telegram-style chat interface with a Tinder-style swipe discovery mechanism. Users can swipe right to 'like' and start conversations with AI-powered personas.",
+  "requestFramePermissions": []
+}
